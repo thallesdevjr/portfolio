@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Thalles Alexandre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div>
+        <h1>Thalles Alexandre</h1>
+        <p>Estudante de Desenvolvimento de Sistemas</p>
+      </div>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contatos">Contato</a></li>
+      </ul>
+      <button id="btn-tema" onclick="alterarTema()">Alterar Tema</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div id="hero-layout">
+        <div id="hero-content">
+          <h2>Thalles Alexandre</h2>
+          <p>Seja bem-vindo ao meu portfólio! 🚀</p>
+          <p id="texto-sobre">Estudante de desenvolvimento, aprendendo HTML, CSS, JavaScript, Python e Banco de Dados, Linguagem C.</p>
+          <br>
+          <a href="https://github.com/thallesdevjr" class="btn-link" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/thalles-a-85439a1a3" class="btn-link" target="_blank">LinkedIn</a>
+          <button class="btn-link" onclick="alterarTexto()">Me Conheça</button>
+        </div>
+
+        <!-- Foto -->
+        <div id="hero-fotos">
+          <img src="foto1.jpeg" alt="Thalles Alexandre" class="foto-principal">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+  <h2>Sobre Mim</h2>
+  <div class="card-sobre">
+    <p>Meu nome é Thalles Alexandre, estudante de Desenvolvimento de Sistemas. Ao longo da minha trajetória venho aprendendo na prática com projetos em HTML, CSS, JavaScript, Python e Banco de Dados, Linguagem C.</p>
+  </div>
+</section>
+
+    <!-- Habilidades -->
+    <section id="habilidades">
+      <h2>Tecnologias</h2>
+      <div class="tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Python</span>
+        <span class="tag">Banco de Dados</span>
+        <span class="tag"> Linguagem C</span>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="cards">
+
+        <article>
+          <h3>Sistema em Python</h3>
+          <p>Cadastro de usuários, controle de estoque, carrinho de compras e conta bancária usando listas, dicionários e tuplas.</p>
+          <a href="https://github.com/thallesdevjr/exercicio.py" target="_blank">Ver Projeto</a>
+        </article>
+
+        <article>
+          <h3>Cadastro de Pets</h3>
+          <p>Sistema de cadastro de pets com busca por tutor, validação de CPF e controle de serviços.</p>
+          <a href="https://github.com/thallesdevjr/cadastroPet" target="_blank">Ver Projeto</a>
+        </article>
+
+        <article>
+          <h3>Modelagem de Banco de Dados</h3>
+          <p>Sistema de companhia aérea com modelagem conceitual (DER), implementação em SQL e análise de situações como overbooking e cancelamentos.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contatos">
+      <h2>Contato</h2>
+      <div class="card-contato">
+        <p>📱 WhatsApp: (31) 9-94615902</p>
+        <p>📧 E-mail: contato.thallesalexandre21@email.com</p>
+        <p>📍 Sabará - MG</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Thalles Alexandre - Todos os direitos reservados.</p>
+  </footer>
+
+  <button id="btn-topo"onclick="voltarTopo()">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
